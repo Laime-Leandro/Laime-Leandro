@@ -1,7 +1,5 @@
 # Leandro Laime
 
----
-
 **DevOps Engineer | DevSecOps & Cloud Security**  
 **AWS | Kubernetes | CI/CD | Linux | Penetration Testing**
 
@@ -19,6 +17,8 @@
 DevOps professional with experience in cloud infrastructure, Kubernetes, CI/CD pipelines and automation.
 
 I'm currently developing my skills in **DevSecOps, cloud security and penetration testing**, combining infrastructure knowledge with security practices throughout the software development lifecycle.
+
+---
 
 ## 🛠️ Technologies
 
